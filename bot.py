@@ -161,7 +161,7 @@ def check_once() -> None:
     sent = load_state()
 
     # 첫 실행: 기존 글은 알리지 않고 기록만 해둡니다 (예전 글 도배 방지)
-    if sent is None:
+    if not sent:
         save_state([p["link"] for p in reversed(posts)])
         log(f"첫 실행입니다. 기존 글 {len(posts)}개를 기록만 했습니다.")
         return
