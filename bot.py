@@ -38,7 +38,7 @@ CHECK_INTERVAL = int(os.environ.get("CHECK_INTERVAL", "600"))
 SUMMARY_LENGTH = int(os.environ.get("SUMMARY_LENGTH", "200"))
 
 # 안내 메시지 / 표시 이름
-NOTICE_MESSAGE = "DAYDREAM STUDIO에 새 글이 업로드 되었습니다!"
+NOTICE_MESSAGE = "# DAYDREAM STUDIO에 새 글이 업로드 되었습니다!"
 BOT_NAME = "DAYDREAM STUDIO"
 
 # 임베드 색상 (16진수)
